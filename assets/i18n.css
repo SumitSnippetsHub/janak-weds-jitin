@@ -1,0 +1,162 @@
+.i18n-hi{display:none!important}
+html[lang="hi"] .i18n-en{display:none!important}
+html[lang="hi"] .i18n-hi{display:revert!important}
+.show-address .i18n-en,
+.event-date .i18n-en,
+.caption .i18n-en,
+.place .i18n-en,
+.touch .i18n-en,
+.hero-btn .i18n-en,
+.directions .i18n-en,
+.instruction .i18n-en,
+.show-front .i18n-en,
+.event-back a .i18n-en{display:contents}
+html[lang="hi"] .show-address .i18n-hi,
+html[lang="hi"] .event-date .i18n-hi,
+html[lang="hi"] .caption .i18n-hi,
+html[lang="hi"] .place .i18n-hi,
+html[lang="hi"] .touch .i18n-hi,
+html[lang="hi"] .hero-btn .i18n-hi,
+html[lang="hi"] .directions .i18n-hi,
+html[lang="hi"] .instruction .i18n-hi,
+html[lang="hi"] .show-front .i18n-hi,
+html[lang="hi"] .event-back a .i18n-hi{display:contents!important}
+
+html[lang="hi"],
+html[lang="hi"] *{
+  letter-spacing:0!important;
+  word-spacing:0!important;
+  text-transform:none!important;
+}
+html[lang="hi"] .bride-name:first-letter,
+html[lang="hi"] :is(.family-letter,.signature,footer) .bride-name:first-letter{
+  font:inherit!important;
+  font-size:inherit!important;
+  font-style:normal!important;
+  letter-spacing:0!important;
+  text-transform:none!important;
+}
+
+html[lang="hi"] body{
+  font-family:"Noto Serif Devanagari","Noto Sans Devanagari","Nirmala UI","Mangal",serif;
+}
+html[lang="hi"] .font-serif,
+html[lang="hi"] .hero-subtext,
+html[lang="hi"] .family-letter,
+html[lang="hi"] .contacts,
+html[lang="hi"] .couple-note,
+html[lang="hi"] #venue p,
+html[lang="hi"] figcaption,
+html[lang="hi"] .show-address,
+html[lang="hi"] .event-copy,
+html[lang="hi"] .caption,
+html[lang="hi"] .swipe,
+html[lang="hi"] .instruction,
+html[lang="hi"] .date-scene h2,
+html[lang="hi"] .date-scene h3,
+html[lang="hi"] .folio header p,
+html[lang="hi"] .folio header h2,
+html[lang="hi"] .scroll-date,
+html[lang="hi"] .touch,
+html[lang="hi"] .hero-badge,
+html[lang="hi"] .hero-btn,
+html[lang="hi"] .directions,
+html[lang="hi"] .contacts h2,
+html[lang="hi"] footer{
+  font-family:"Noto Serif Devanagari","Noto Sans Devanagari","Nirmala UI",serif;
+  font-style:normal;
+}
+html[lang="hi"] .hero-title-main,
+html[lang="hi"] .hero-title-weds,
+html[lang="hi"] .bride-name,
+html[lang="hi"] .family-letter h3,
+html[lang="hi"] .signature,
+html[lang="hi"] footer h2,
+html[lang="hi"] .font-cursive,
+html[lang="hi"] #venue h2{
+  font-family:"Noto Serif Devanagari","Noto Sans Devanagari","Nirmala UI",serif!important;
+  font-style:normal!important;
+  font-weight:600;
+}
+html[lang="hi"] footer h2{
+  white-space:normal;
+  font-size:clamp(32px,8.5vw,58px)!important;
+}
+html[lang="hi"] .hero-title-main{
+  font-size:clamp(36px,9vw,78px);
+  line-height:1.25;
+}
+html[lang="hi"] .hero-btn,
+html[lang="hi"] .directions{
+  font-family:"Noto Sans Devanagari","Nirmala UI",sans-serif;
+  font-weight:600;
+}
+
+.arrow::before,
+.auto::before{
+  background:none;
+  border:none;
+  box-shadow:none;
+}
+
+.events .leaf{
+  max-width:560px;
+}
+.events .fan{
+  height:max(250px,71cqw);
+}
+.events .arrow{
+  top:50%;
+  transform:translateY(-50%);
+}
+.story .arrow.prev,
+.events .arrow.prev{left:.8%}
+.story .arrow.next,
+.events .arrow.next{right:.8%}
+@media(min-width:670px){
+  .events.folio,
+  .events .leaf{overflow:visible}
+  .events .arrow.prev{left:-16%}
+  .events .arrow.next{right:-16%}
+}
+
+.story-photo.couple{
+  object-fit:cover;
+  object-position:center 42%;
+  background:#fff0dc;
+}
+
+html[lang="hi"] .family-letter h2{
+  line-height:1.55!important;
+  word-spacing:.12em!important;
+  margin:12px auto 20px;
+  max-width:16em;
+}
+
+html[lang="hi"] .scroll-hi-invite.i18n-hi{display:flex!important}
+.scroll-hi-invite{
+  position:absolute;
+  left:10%;
+  right:10%;
+  top:18cqw;
+  height:46cqw;
+  z-index:2;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:1cqw;
+  background:#f4e6d3;
+  color:#83142b;
+  text-align:center;
+  padding:1cqw 2cqw 0;
+}
+.scroll-hi-invite .kicker{
+  font:italic 500 4.1cqw/1.3 "Noto Serif Devanagari",serif;
+}
+.scroll-hi-invite .title{
+  font:700 9.4cqw/1.15 "Noto Serif Devanagari",serif;
+}
+.scroll-hi-invite .sub{
+  font:600 4.4cqw/1.3 "Noto Serif Devanagari",serif;
+}
